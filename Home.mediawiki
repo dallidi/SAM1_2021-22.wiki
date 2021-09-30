@@ -1,15 +1,3 @@
-Heading
-=======
-
-Sub-heading
------------
-
-Paragraphs are separated 
-by a blank line.
-
-Two spaces at the end of a line  
-produce a line break.
-
 Welcome to the SAM1_2021-22 wiki!
 
 = Esempi =
@@ -29,6 +17,7 @@ Oggetti:
 ** sotto-oggetto 2.2
 
 Linea di separazione
+
 ---
 
 Nel [https://www.cptbellinzona.ti.ch/ Centro Professionale Tecnico di Bellinzona] hanno sede le seguenti scuole:
@@ -36,22 +25,4 @@ Nel [https://www.cptbellinzona.ti.ch/ Centro Professionale Tecnico di Bellinzona
 *[http://www.samb.ti.ch/ SAMB] Scuola Arti e Mestieri Bellinzona
 *[https://www.cptbellinzona.ti.ch/maturita/MPT.php MPT] Maturità Professionale Tecnica
 *[http://www.ssst.ti.ch/ SSST] Scuola Specializzata Superiore di Tecnica
-
-== Tabelle ==
-|= |= table |= header |
-| a | table | row |
-| b | table | row |
-
-Hello<ref name="LoC">[https://www.loc.gov/about/ Library of Congress]</ref> World!<ref>https://www.w3.org/</ref>
-
-Hello again!<ref name="LoC" /><ref>Perry's Handbook, Sixth Edition, McGraw-Hill Co., 1984.</ref>
-
-References: {{reflist}}
-
-no indent (normal)
-:first indent
-::second indent
-:::third indent
-::::fourth indent
-{{Outdent|4}} return to left margin
 
